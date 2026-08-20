@@ -1,0 +1,12 @@
+body { background-color: #f4f6f9; }
+.navbar-brand { letter-spacing: 0.5px; }
+.table thead { font-size: 0.85rem; text-transform: uppercase; }
+.card { border-radius: 10px; }
+
+/* Bonus 5 - Version imprimable : masque la navigation et les boutons d'action */
+@media print {
+    .navbar, .no-print, form, .pagination, footer { display: none !important; }
+    body { background: #fff; }
+    .container { width: 100%; max-width: 100%; }
+    .card { border: 1px solid #ccc; box-shadow: none; }
+}
